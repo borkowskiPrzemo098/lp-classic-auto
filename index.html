@@ -447,8 +447,10 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 .pays__list img{height:36px;width:auto;max-width:140px;object-fit:contain}
 @media (max-width:600px){.guard__pts{grid-template-columns:1fr}.pays__list{gap:16px 28px}.pays__list img{height:28px}}
 
-.draska__row span+span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mustard);margin-right:28px;vertical-align:middle}
-@media (max-width:600px){.draska__row{flex-direction:column;gap:6px}.draska__row span+span::before{display:none}}
+.draska__row{gap:0!important;flex-wrap:nowrap!important;font-size:clamp(.85rem,1.75vw,1.4rem)!important}
+.draska__row span{gap:0!important;white-space:nowrap}
+.draska__row span+span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mustard);margin:0 clamp(14px,2vw,26px);vertical-align:middle;flex:none}
+@media (max-width:600px){.draska__row{flex-direction:column;gap:6px!important;font-size:1.05rem!important}.draska__row span+span::before{display:none}}
 /* ---------- footer ---------- */
 .foot{background:var(--ink);color:#cbbfa6;padding:56px 0 110px;font-size:.92rem;border-top:4px solid var(--mustard)}
 .foot__grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}
@@ -481,6 +483,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 </style>
 </head>
 <body>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
@@ -676,7 +679,8 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 
 
 <section class="reviews" aria-labelledby="h-rev">
-    <div class="wrap">
+  
+  <div class="wrap">
     <div class="reviews__head">
       <h2 id="h-rev" class="disp reg">Opinie klientów</h2>
       <p class="reviews__note">Przykładowy układ — opinie zostaną uzupełnione</p>
