@@ -1130,5 +1130,9 @@ display:flex; flex-direction:column; align-items:center; color:#fff; font-size:1
 })();
 
 </script>
+<script>
+/* na telefonie i tablecie przyciski "Zamawiam" przewijają prosto do pól formularza (nad nimi jest jeszcze opis talonu) */
+(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#zamowienie"]');if(!a||window.innerWidth>900)return;var t=document.getElementById('o-form');if(!t)return;e.preventDefault();var y=window.pageYOffset;t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});setTimeout(function(){if(window.pageYOffset===y)t.scrollIntoView();},600);});})();
+</script>
 </body>
 </html>
