@@ -204,9 +204,9 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 
 /* ---------- series sheet (ink) ---------- */
 .series{background:var(--ink);color:var(--paper);padding:clamp(64px,8vw,112px) 0;position:relative}
-.series__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(36px,4vw,56px)}
-.series h2{font-size:clamp(2.3rem,5vw,4.2rem);max-width:13ch}
-.series__head p{max-width:40ch;margin:0;color:#d9cfba;font-size:1.08rem}
+.series__head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;margin-bottom:clamp(36px,4vw,56px)}
+.series h2{font-size:clamp(2.3rem,5vw,4.2rem);max-width:none}
+.series__head p{max-width:64ch;margin:0;color:#d9cfba;font-size:1.08rem}
 .series__head p b{color:var(--mustard)}
 .sheet{list-style:none;margin:0;padding:clamp(14px,2vw,22px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);background:#221d16;border:2px dashed #5b5040;border-radius:6px}
 .car{--c:var(--blue);position:relative;background:var(--card);color:var(--ink);border:3px solid #000;border-radius:4px;padding:8px;display:flex;flex-direction:column;box-shadow:4px 3px 0 -1px var(--c);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s cubic-bezier(.2,.8,.2,1)}
