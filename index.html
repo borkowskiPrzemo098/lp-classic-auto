@@ -187,11 +187,20 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 .medal{background:var(--red);color:var(--paper);padding:clamp(64px,8vw,112px) 0;position:relative;overflow:hidden}
 .medal::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(0,0,0,.1) 1.1px,transparent 1.5px) 0 0/8px 8px}
 .medal__in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
-.medal__img{position:relative}
-.medal__img::before{content:"";position:absolute;inset:6% 4% 2%;border-radius:50%;background:var(--red-deep)}
-.medal__img img{position:relative;filter:drop-shadow(0 26px 24px rgba(40,6,0,.55))}
-.medal h2{font-size:clamp(2.4rem,5.2vw,4.4rem);margin-bottom:.35em}
-.medal__copy>p{font-size:1.1rem;max-width:46ch;color:#ffe9dd}
+.medal__img{position:relative;aspect-ratio:1/1}
+.medal__img::before{content:"";position:absolute;inset:8%;border-radius:50%;background:var(--red-deep)}
+.medal__img img{position:absolute;filter:drop-shadow(0 26px 24px rgba(40,6,0,.55))}
+.medal__rev{width:66%;right:0;top:0}
+.medal__obv{width:70%;left:0;bottom:0}
+.medal h2{font-size:clamp(2.2rem,4.2vw,3.6rem);margin-bottom:.3em}
+.medal__copy>p{font-size:1.04rem;max-width:48ch;color:#ffe9dd;margin-bottom:0}
+.medal .side{margin:22px 0 24px}
+.medal .side dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.medal .side dl>div{padding:10px 14px;border-bottom:1.5px dashed rgba(22,19,15,.35)}
+.medal .side dl>div:nth-child(odd){border-right:1.5px dashed rgba(22,19,15,.35)}
+.medal .side dl>div:nth-last-child(-n+2){border-bottom:0}
+.medal .side dt,.medal .side dd{padding:0;border:0}
+.medal .side dd{font-size:.98rem;line-height:1.3;margin-top:2px}
 .side{margin:28px 0 30px;background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:4px;padding:6px;box-shadow:var(--shadow);position:relative}
 .side::before{content:"";position:absolute;inset:4px;border:1.5px solid var(--ink);pointer-events:none}
 .side dl{margin:0;display:grid;grid-template-columns:auto 1fr}
@@ -632,18 +641,18 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 
 <section class="medal" aria-labelledby="h-medal">
   <div class="wrap medal__in">
-    <div class="medal__img"><img src="https://borkowskiprzemo098.github.io/lp-classic-auto/img/fiat-para.webp" alt="Medal Fiat 126p z kolekcji Classic Auto — awers i rewers" width="725" height="691" loading="lazy"></div>
+    <div class="medal__img"><img class="medal__rev" src="https://borkowskiprzemo098.github.io/lp-classic-auto/img/fiat-rewers.webp" alt="Rewers medalu: prędkościomierz i napis Classic Auto" width="900" height="893" loading="lazy"><img class="medal__obv" src="https://borkowskiprzemo098.github.io/lp-classic-auto/img/fiat-awers.webp" alt="Awers medalu: czerwony Fiat 126p" width="900" height="918" loading="lazy"></div>
     <div class="medal__copy">
       <h2 id="h-medal" class="disp reg--ink">Mały Fiat. Duży medal.</h2>
       <p>Na awersie legendarny Maluch w&nbsp;pełnym kolorze, na rewersie tarcza prędkościomierza z&nbsp;napisem Classic Auto. Medal wybito w&nbsp;najwyższej jakości menniczej w&nbsp;szlachetnej miedzi, platerowano czystym złotem i&nbsp;selektywnie pokryto kolorem.</p>
       <div class="side">
         <dl>
-          <dt>Materiał</dt><dd>miedź platerowana czystym złotem</dd>
-          <dt>Wykończenie</dt><dd>selektywnie barwiony</dd>
-          <dt>Waga</dt><dd>20&nbsp;g</dd>
-          <dt>Średnica</dt><dd>40&nbsp;mm</dd>
-          <dt>Nakład</dt><dd>3000 pełnych kolekcji</dd>
-          <dt>W&nbsp;zestawie</dt><dd>certyfikat autentyczności</dd>
+          <div><dt>Materiał</dt><dd>miedź platerowana czystym złotem</dd></div>
+          <div><dt>Wykończenie</dt><dd>selektywnie barwiony</dd></div>
+          <div><dt>Waga</dt><dd>20&nbsp;g</dd></div>
+          <div><dt>Średnica</dt><dd>40&nbsp;mm</dd></div>
+          <div><dt>Nakład</dt><dd>3000 pełnych kolekcji</dd></div>
+          <div><dt>W&nbsp;zestawie</dt><dd>certyfikat autentyczności</dd></div>
         </dl>
       </div>
       <a class="btn btn--big" href="#zamowienie">Zamawiam za&nbsp;99&nbsp;zł<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
