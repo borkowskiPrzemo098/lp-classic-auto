@@ -432,6 +432,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 </style>
 </head>
 <body>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
@@ -496,46 +497,6 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 </div>
 
 
-<section class="plans" aria-labelledby="h-plans">
-  <div class="wrap">
-    <div class="plans__head">
-      <h2 id="h-plans" class="disp reg">Jak chcesz zbierać?</h2>
-      <p>Medal po medalu, co miesiąc, albo cały garaż od razu z&nbsp;rabatem 600&nbsp;zł. Wybierz, a&nbsp;formularz poniżej się dopasuje.</p>
-    </div>
-    <div class="plans__grid">
-      <article class="plan">
-        <h3 class="plan__name">Co miesiąc nowe auto</h3>
-        <p class="plan__sub">Zbierasz spokojnie, krok po kroku</p>
-        <div class="plan__visual"><img src="img/fiat.webp" alt="Medal Fiat 126p" width="480" height="480" loading="lazy"></div>
-        <div class="plan__price"><b>69&nbsp;zł</b><span>za Malucha na start</span></div>
-        <p class="plan__then">Potem 149&nbsp;zł za medal <s>169&nbsp;zł</s>, raz w&nbsp;miesiącu</p>
-        <ul>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Płacisz przy każdej przesyłce, z&nbsp;rachunku</li>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Blister kolekcjonerski gratis z&nbsp;trzecim medalem</li>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Przerywasz lub zawieszasz w&nbsp;dowolnej chwili</li>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>14 dni na zwrot każdego medalu</li>
-        </ul>
-        <a class="btn btn--big" href="#zamowienie" data-plan="22">Zaczynam od Malucha<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="plan plan--set">
-        <span class="plan__tag">Rabat 600&nbsp;zł</span>
-        <h3 class="plan__name">Cały garaż od razu</h3>
-        <p class="plan__sub">Wszystkie 12 medali w&nbsp;jednej przesyłce</p>
-        <div class="plan__visual"><div class="plan__stack">
-          <img src="img/wolga.webp" alt="" style="left:0" loading="lazy"><img src="img/trabant.webp" alt="" style="left:16%" loading="lazy"><img src="img/garbus.webp" alt="" style="left:32%" loading="lazy"><img src="img/fiat.webp" alt="Medale z kolekcji Classic Auto" style="left:48%;top:24px" loading="lazy">
-        </div></div>
-        <div class="plan__price"><b>1090&nbsp;zł</b><s>1690&nbsp;zł</s></div>
-        <p class="plan__then">Komplet 12 legend PRL-owskich szos bez czekania</p>
-        <ul>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Wszystkie 12 medali od razu w&nbsp;Twoim domu</li>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Folder kolekcjonerski i&nbsp;certyfikaty w&nbsp;zestawie</li>
-          <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Gotowy, efektowny prezent dla taty lub dziadka</li>
-        </ul>
-        <a class="btn btn--big btn--red" href="#zamowienie" data-plan="set">Biorę cały zestaw<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </article>
-    </div>
-  </div>
-</section>
 
 <section class="order" id="zamowienie" aria-labelledby="h-order">
   <div class="wrap">
@@ -554,7 +515,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
         <p class="talon__decl" id="o-decl">Kupując medal „Fiat 126p” w&nbsp;cenie specjalnej 69&nbsp;zł, jednocześnie rozpoczynam kolekcję Classic Auto. Kolejne 11 medali otrzymam raz w&nbsp;miesiącu, każdy w&nbsp;gwarantowanej cenie 149&nbsp;zł, wraz z&nbsp;rachunkiem do opłacenia. Koszt pakowania i&nbsp;wysyłki to 14,99&nbsp;zł. Kolekcję mogę przerwać w&nbsp;dowolnym momencie, a&nbsp;na każdy medal mam 14 dni do namysłu.</p>
         <figure class="etk talon__scene"><div class="etk__img"><img src="img/kluczyki.webp" alt="Para odbiera kluczyki do nowego czerwonego Fiata 126p z kokardą — ilustracja w stylu PRL-owskiej etykiety" width="900" height="1200" loading="lazy"></div><figcaption>Twój Maluch czeka!</figcaption></figure>
       </div>
-      <form class="talon__form" id="o-form" novalidate data-product-link="https://azaurum.pl/kolekcja-classic-auto-legendarne-auta-prl-u,3,2731,1481" data-set-link="https://azaurum.pl/kolekcja-classic-auto-legendarne-auta-prl-u,3,2731,1518" aria-label="Zamówienie medalu Fiat 126p">
+      <form class="talon__form" id="o-form" novalidate data-product-link="https://azaurum.pl/kolekcja-classic-auto-legendarne-auta-prl-u,3,2731,1481" aria-label="Zamówienie medalu Fiat 126p">
         <h3>Dane do wysyłki</h3>
         <div class="fgrid">
           <div class="f f--3"><label for="o-first">Imię</label><input id="o-first" name="firstName" autocomplete="given-name" required aria-describedby="o-first-e"><p class="f__err" id="o-first-e" hidden></p></div>
@@ -571,7 +532,6 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
           <legend>Sposób płatności</legend>
           <label class="pay__opt is-on"><input type="radio" name="payment" value="22" data-fee="0" checked><span><b>Płatność online</b><small>BLIK, karta, szybki przelew (PayU)</small><span class="pay__logos"><img src="img/pay-blik.png" alt="BLIK"><img src="img/pay-payu.png" alt="PayU"><img src="img/pay-b.png" alt="Google Pay"><img src="img/pay-c.png" alt="Apple Pay"></span></span><span class="pay__price">0,00&nbsp;zł</span></label>
           <label class="pay__opt"><input type="radio" name="payment" value="27" data-fee="7.99"><span><b>Za pobraniem</b><small>Gotówką lub kartą u&nbsp;kuriera</small></span><span class="pay__price">+7,99&nbsp;zł</span></label>
-          <label class="pay__opt pay__opt--set"><input type="radio" name="payment" value="set" data-fee="0"><span><b>Cały zestaw 12 medali od razu</b><small>Wszystkie auta w&nbsp;jednej przesyłce za <strong>1090&nbsp;zł</strong>, rabat 600&nbsp;zł</small></span></label>
         </fieldset>
         <div class="sum" aria-live="polite">
           <div class="sum__row"><span id="s-name">Medal „Fiat 126p”, Classic Auto</span><span id="s-price">69,00&nbsp;zł</span></div>
@@ -685,7 +645,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 
 <section class="gifts" aria-labelledby="h-gifts">
   <div class="wrap gifts__in">
-    <figure class="gift__pic"><img src="img/zestaw.webp" alt="Folder kolekcjonerski Classic Auto z certyfikatem i medalami kolekcji" width="475" height="450" loading="lazy"></figure>
+    <figure class="gift__pic"><img src="img/folder.webp" alt="Folder kolekcjonerski Classic Auto z certyfikatem autentyczności" width="468" height="340" loading="lazy"></figure>
     <div class="gift">
       <h2 id="h-gifts" class="disp reg">Co dostajesz w&nbsp;kolekcji</h2>
       <p class="gift__lead">Każdy medal przychodzi z&nbsp;dokumentem autentyczności, a&nbsp;cała seria ma swoje miejsce w&nbsp;kolekcjonerskim folderze Classic Auto, gotowym do pokazania i&nbsp;na prezent.</p>
@@ -867,7 +827,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
     if(typeof fbq==='function')fbq('track','AddToCart',{content_ids:sp.id,content_name:sp.name,value:Number(String(sp.price).replace(',','.')),currency:'PLN',quantity:1,content_type:'product'});
   }catch(e){}}
   function run(){
-    var wantsSet=isSet(), link=form.getAttribute(wantsSet?'data-set-link':'data-product-link');
+    var wantsSet=isSet(), link=form.getAttribute('data-product-link');
     if(!onShop){ setBusy(true); location.href=link; return; }
     setBusy(true);
     var url=orderUrl(), f=form.elements;
@@ -890,7 +850,6 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
     var first=null; order.forEach(function(n){var el=form.elements[n];if(!check(el)&&!first)first=el;});
     if(first){first.focus();return;} run();
   });
-  [].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){var r=form.querySelector('input[name="payment"][value="'+a.getAttribute('data-plan')+'"]');if(r){r.checked=true;sync();}});});
   sync();
 })();
 
