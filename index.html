@@ -1124,7 +1124,7 @@ display:flex; flex-direction:column; align-items:center; color:#fff; font-size:1
           .then(function(){return act('Order/StepNext');}).catch(function(){})
           .then(function(){location.href=url;});
       });
-    }).catch(function(err){showError((err&&err.message)||'Nie udało się przekazać zamówienia. Spróbuj ponownie za chwilę.');setBusy(false);});
+    }).catch(function(err){var m=err&&err.message;showError(m&&!/fetch|network|json|token|undefined/i.test(m)?m:'Nie udało się przekazać zamówienia. Spróbuj ponownie za chwilę.');setBusy(false);});
   }
   form.addEventListener('submit',function(e){
     e.preventDefault(); if(busy)return; errBox.hidden=true;
